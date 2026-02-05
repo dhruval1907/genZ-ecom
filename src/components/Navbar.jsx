@@ -14,11 +14,11 @@ const Navbar = () => {
                 <div className="flex w-full h-full items-center justify-between">
 
                     {/* LEFT SECTION */}
-                    <div className="flex w-full md:w-[65%] h-full justify-between items-center">
+                    <div className="flex w-full md:w-[65%] lg:w-[60%] h-full justify-between items-center">
 
                         {/* Logo */}
                         <div className="logo">
-                            <img src={logo} alt="" className="h-20 md:h-30 w-auto md:w-40" />
+                            <img src={logo} alt="" className="h-20 md:h-30 w-auto md:w-40 lg:w-35   " />
                         </div>
 
                         {/* Links (desktop same UI) */}
