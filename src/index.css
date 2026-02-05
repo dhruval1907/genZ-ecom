@@ -20,6 +20,11 @@ body {
   background-color: rgb(227, 239, 242);
   
 }
-.home{
-  /* background-color: #F6F6F6; */
+::-webkit-scrollbar{
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb{
+  border-radius: 50px;
+  background-color: gray;
 }

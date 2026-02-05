@@ -32,19 +32,21 @@ const Home2 = () => {
             {/* products cardssss */}
             <div className='product-card flex justify-around  w-full h-[80%]  ' style={{ marginTop: '3rem' }}>
                 <div className='left-div w-[30%] bg-[#F6F6F6] rounded-2xl' style={{ padding: "1rem" }}>
-                    <h1>👟 Sneakers</h1>
-                    <p>
-                        Running Sneakers <br />
-                        Casual Sneakers <br />
-                        High-Top Sneakers <br />
-                        Low-Top Sneakers <br />
-                        Sports Sneakers <br />
-                        Chunky Sneakers <br />
-                        Slip-On Sneakers <br />
-                        Street Style Sneakers <br />
-                    </p>
-                    <div className=''>
-                        <img src={img} alt="" />
+                    <div className=' w-50  bg-[#fde3e3f3] flex  items-center justify-center rounded-full ' style={{ paddingTop: "0.5rem",marginBottom:"1rem" }}>
+                        <h1 className='text-2xl ' style={{ marginBottom: '20px' }}>👟 Sneakers</h1>
+                    </div>
+                    <div style={{ paddingLeft: "2rem" }}>
+                        <p className='text-xl'>
+                            Running Sneakers <br />
+                            Casual Sneakers <br />
+                            High-Top Sneakers <br />
+                            Low-Top Sneakers <br />
+                            Sports Sneakers <br />
+                            Chunky Sneakers <br />
+                        </p>
+                    </div>
+                    <div className='flex justify-end items-end'>
+                        <img src={img} alt="" className='h-[90%] w-[90%]' />
                     </div>
                 </div>
                 <div className='right-div w-[30%] flex flex-col justify-between '>
